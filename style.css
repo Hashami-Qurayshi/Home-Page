@@ -274,7 +274,7 @@ button:hover {
   width: 100%;
   height: fit-content;
   border-radius: 1.5em;
-  background-image: url(/Images/texture.svg);
+  background-image: url(./Images/texture.svg);
   overflow: hidden;
 }
 
@@ -718,7 +718,7 @@ button:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url(/Images/frame-bg.jpg);
+  background-image: url(./Images/frame-bg.jpg);
   background-size: cover;
 }
 
@@ -738,7 +738,7 @@ button:hover {
   height: 92%;
   object-fit: fill;
   transition: transform 0.35s ease;
-  cursor: url("/Images/playCursor.svg"), pointer;
+  cursor: url("./Images/playCursor.svg"), pointer;
 }
 
 .video-frame:hover img {
